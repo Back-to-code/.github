@@ -1,30 +1,30 @@
-## Wat en waarom
+## What and why
 
-<!-- Twee of drie zinnen: wat verandert er en waarom. Ticket: een klikbare Kendo-link, of Closes #n / Refs #n voor een GitHub-issue, of - zonder ticket. -->
+<!-- Two or three sentences: what changes and why. Ticket: a clickable Kendo link, Closes #n or Refs #n for a GitHub issue, or - without a ticket. -->
 
 Ticket:
 
-## Bewijs
+## Proof
 
-<!-- Per acceptatiecriterium: wat liet zien dat het werkt, met de uitvoer of een screenshot. Houd het kort; volledige logs gaan in het blok onderaan. -->
+<!-- Per acceptance criterion: what showed it works, with the output or a screenshot. Keep it short; full logs go in the block at the bottom. -->
 
 -
 
-## Keuzes
+## Choices
 
-<!-- Beslissingen waar de reviewer anders had kunnen kiezen, met het alternatief. Laat "Geen" staan als er geen zijn. -->
+<!-- Decisions where the reviewer might have chosen differently, with the alternative. Leave "None" when there are none. -->
 
-Geen
+None
 
-## Risico
+## Risk
 
-<!-- Wat niet zomaar terug te draaien is: een migratie, een datawijziging, een wijziging aan de deploy of de rechten. Laat "Geen" staan als er niets is. -->
+<!-- What can't simply be reverted: a migration, a data change, a change to the deploy or to permissions. Leave "None" when there is nothing. -->
 
-Geen
+None
 
 <details>
-<summary>Verder</summary>
+<summary>More</summary>
 
-<!-- Alles wat de auteur verder kwijt wil: volledige uitvoer, overwogen alternatieven, aantekeningen. -->
+<!-- Anything else the author wants to say: full output, alternatives considered, notes. -->
 
 </details>
