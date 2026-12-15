@@ -1,25 +1,30 @@
 ## Wat en waarom
 
-Kendo:
+<!-- Twee of drie zinnen: wat verandert er en waarom. Ticket: een klikbare Kendo-link, of Closes #n / Refs #n voor een GitHub-issue, of - zonder ticket. -->
 
-## Hoe te controleren
+Ticket:
 
-1.
+## Bewijs
+
+<!-- Per acceptatiecriterium: wat liet zien dat het werkt, met de uitvoer of een screenshot. Houd het kort; volledige logs gaan in het blok onderaan. -->
+
+-
+
+## Keuzes
+
+<!-- Beslissingen waar de reviewer anders had kunnen kiezen, met het alternatief. Laat "Geen" staan als er geen zijn. -->
+
+Geen
+
+## Risico
+
+<!-- Wat niet zomaar terug te draaien is: een migratie, een datawijziging, een wijziging aan de deploy of de rechten. Laat "Geen" staan als er niets is. -->
+
+Geen
 
 <details>
-<summary>Securitychecklist</summary>
+<summary>Verder</summary>
 
-- [ ] Invoer gevalideerd
-- [ ] Autorisatie afgedwongen in code, niet alleen in de interface
-- [ ] Geen secrets of persoonsgegevens in code of logs
-- [ ] Tests voor gedrag
-- [ ] Wijzigt `.github/workflows/` of de deploy: tweede reviewer gevraagd
-
-</details>
-
-<details>
-<summary>Verificatie</summary>
-
-Wat elke check bewees, per acceptatiecriterium. Bij UI-wijzigingen: screenshots.
+<!-- Alles wat de auteur verder kwijt wil: volledige uitvoer, overwogen alternatieven, aantekeningen. -->
 
 </details>
